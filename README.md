@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e7490&height=180&section=header&text=Ashish%20Prasad%20Gupta&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Python%20%7C%20AI%2FML%20Applications&descAlignY=58&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E7490&center=true&vCenter=true&width=700&lines=Backend+Developer;Python+%7C+Django+%7C+DRF;RAG+%7C+LLM+Applications;SIH+2025+Grand+Finalist" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E7490&center=true&vCenter=true&width=700&lines=Backend+Developer;Python+%7C+Django+%7C+DRF;RAG+%7C+SLM+%7C+LLM+Applications;SIH+2025+Grand+Finalist" alt="Typing SVG"/>
 
 <p>
 <a href="https://www.linkedin.com/in/ashish-prasad-gupta-643299317"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -14,7 +14,7 @@
 
 ## About Me
 
-Computer Science Engineering student from **Bhopal, India**, specializing in Python backend development and AI-powered applications. I build Django REST APIs, AI/ML prediction pipelines, and LLM-powered systems — including **GATI**, an infrastructure intelligence backend, and **Zentra**, an AI-powered learning platform I built independently.
+Computer Science Engineering student from **Bhopal, India**, specializing in Python backend development and AI-powered applications. I build Django REST APIs, AI/ML prediction pipelines, and LLM-powered systems — including **GATI**, an infrastructure intelligence backend, **Zentra**, an AI-powered learning platform I built independently, **PARAKH**, a RAG-powered RTI backend, and the **SLM extraction service** for BriefReady.
 
 - 🏆 **Smart India Hackathon 2025 Grand Finalist**
 - 🎓 B.Tech CSE @ Jai Narain College of Technology, Bhopal (2024–2028)
@@ -54,6 +54,16 @@ Backend I developed independently — REST APIs for authentication, notes, learn
 Secure communication platform built for Smart India Hackathon 2025 (Grand Finalist) — personnel management, role-based access control, facial verification with FaceNet embeddings and AWS Rekognition, real-time monitoring with Firebase and WebSockets.
 
 `Python` `Node.js` `Firebase` `FaceNet` `AWS Rekognition` `WebSockets`
+
+### ⚖️ [PARAKH — RAG-Powered RTI Backend](https://github.com/Ashishprasadgupta1508)
+Backend for PARAKH, an RTI (Right to Information) platform — a RAG-based system that retrieves relevant RTI Act provisions and past information to help users understand, draft and track RTI applications. Django backend deployed on Render with embedding-based retrieval over legal documents.
+
+`Python` `Django` `RAG` `Embeddings` `Render`
+
+### 🤖 BriefReady — SLM AI Extraction Service
+Step 3 AI extraction service for BriefReady (CodePulse Hackathon, Team AUREN) — a Django REST API that runs a Qwen SLM via Groq to turn a client's project request into Confirmed, Unclear and Missing points, each backed by an exact quote from the original request. Deployed live on Render.
+
+`Python` `Django` `DRF` `SLM` `Qwen` `Groq` `Render`
 
 ### 🎨 [ArtSphere — Creative Marketplace](https://github.com/Ashishprasadgupta1508/ArtSphere)
 Marketplace for artist portfolios, artwork uploads and client discovery, with creator dashboard, Firebase Authentication and Firestore.
